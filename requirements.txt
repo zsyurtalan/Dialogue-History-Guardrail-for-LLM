@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+requests
+
+numpy<2
+scikit-learn
+torch
+transformers
+datasets
